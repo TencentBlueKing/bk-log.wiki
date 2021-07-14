@@ -3,7 +3,7 @@
 
 腾讯蓝鲸体系产品架构图-社区版
 
-![](../resource/img/wiki//blueking.png)
+![](https://github.com/TencentBlueKing/bk-log/blob/master/docs/resource/img/wiki/blueking.png)
 
 ### 说明
 
