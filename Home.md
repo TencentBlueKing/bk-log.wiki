@@ -49,5 +49,3 @@ CI 平台：https://github.com/Tencent/bk-ci
 基础计算平台：https://github.com/Tencent/bk-base
 
 容器管理平台：https://github.com/Tencent/bk-bcs
-
-容器管理平台 SaaS：https://github.com/Tencent/bk-bcs-saas
